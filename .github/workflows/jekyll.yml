@@ -13,11 +13,6 @@ on:
 permissions:
   contents: write
 
-# Allow only one concurrent deployment
-concurrency:
-  group: "pages"
-  cancel-in-progress: false
-
 jobs:
   build:
     runs-on: ubuntu-24.04
