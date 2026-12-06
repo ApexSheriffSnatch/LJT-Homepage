@@ -1,4 +1,4 @@
-# Workflow for building the Academic Pages / Jekyll site and deploying it to the gh-pages branch
+# Workflow for building the Academic Pages / Jekyll site and deploying it to the gh-pages branch.
 name: Deploy site to gh-pages
 
 on:
